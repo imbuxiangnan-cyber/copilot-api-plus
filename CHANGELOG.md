@@ -12,6 +12,7 @@
 
 - 对有权采用新许可的新增及修改贡献采用现成的 MIT + NO CLAUDE（MITNC-1.0）冻结原文，仅替换项目版权署名；同步中英文 README 的版本、来源与排除范围。
 - 将原上游 MIT 全文保存在 `LICENSE.upstream`，以 `NOTICE` 说明适用范围及既有授权，并将两者纳入 npm 包。
+- 容器运行层同步携带 `LICENSE`、`LICENSE.upstream` 和 `NOTICE`。
 
 ## [1.8.1] - 2026-10-28
 
