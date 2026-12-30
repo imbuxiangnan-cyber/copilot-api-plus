@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/copilot-api-plus.svg)](https://www.npmjs.com/package/copilot-api-plus)
 [![CI](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Source-available](https://img.shields.io/badge/License-Source--available-orange.svg)](LICENSE)
 
 [English](README.en.md) | 简体中文
 
@@ -1014,4 +1014,6 @@ npx copilot-api-plus@latest start --manual
 
 ## 📄 许可证
 
-MIT License
+本项目有权采用新许可的新增及修改内容使用 [Copilot API Plus Restricted Source License 1.0](LICENSE)，仅禁止 Anthropic, PBC 及其控制、受其控制或与其受共同控制的关联实体使用，也不得代表这些主体使用或向其转授权。其他独立用户仍可商用，也可使用 Claude 或 Claude Code 集成。
+
+这是带主体限制的源码可用许可，不是标准 MIT 或 OSI 认可的开源许可。原上游代码继续使用 MIT；此前已按 MIT 发布的版本保留既有授权。完整适用范围、排除条款及原作者声明见 [LICENSE](LICENSE)。

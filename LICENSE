@@ -1,3 +1,87 @@
+Copilot API Plus Restricted Source License 1.0
+(Anthropic Exclusion)
+
+This is a custom source-available license, not the MIT License and not an
+OSI-approved open source license. The upstream MIT notice is preserved below.
+
+1. Scope and existing rights
+
+"Covered Contributions" means copyrightable additions or modifications to
+Copilot API Plus that their respective copyright holders make available under
+this license and have the right to license on these terms. Each copyright
+holder retains ownership of their contributions.
+
+Covered Contributions do not include the original upstream material licensed
+under MIT, third-party dependencies, or contributions for which the relevant
+copyright holder has not authorized these terms. Those materials remain
+subject to their respective licenses.
+
+These terms do not revoke, replace, or narrow permissions already granted
+under MIT or another license for previously released copies. In particular,
+versions of this project previously distributed under MIT retain that license.
+No restriction in this document overrides the upstream MIT grant below.
+
+2. Excluded parties
+
+"Anthropic" means Anthropic, PBC, the company providing Claude products.
+"Excluded Parties" means Anthropic and any legal entity that directly or
+indirectly controls, is controlled by, or is under common control with
+Anthropic. "Control" means ownership of more than fifty percent of the voting
+interests, or the legal power to direct the entity's management or policies.
+
+A person or entity is not an Excluded Party merely because it is an independent
+customer or user of Claude, Claude Code, or another Anthropic product.
+
+3. Permission and exclusion
+
+Subject to these terms, each copyright holder grants persons and entities
+other than Excluded Parties permission, free of charge, to use, copy, modify,
+merge, publish, distribute, sublicense, and sell copies of their Covered
+Contributions, including for commercial purposes.
+
+No permission is granted under this license to Excluded Parties. An Excluded
+Party may not exercise any of the rights above in the Covered Contributions,
+whether for internal use, research, model training or evaluation, product
+development, hosting, or commercial use, without a separate written license
+from the relevant copyright holders.
+
+No recipient may exercise these permissions on behalf of an Excluded Party or
+sublicense the Covered Contributions to an Excluded Party. Redistribution or
+sublicensing of Covered Contributions must preserve this exclusion and may
+not purport to grant the rights withheld by this license.
+
+Ordinary independent users may use this project with Claude or Claude Code;
+that integration alone is not a prohibited use. This license restricts the
+identified organizations, not the choice of model or client by other users.
+
+4. Notices and compliance
+
+Copies or substantial portions of Covered Contributions must include this
+license and all applicable copyright, attribution, and third-party license
+notices. Recipients must preserve the distinction between Covered
+Contributions and material distributed under other licenses.
+
+The permissions granted by this license are conditional on compliance with
+its terms. They terminate for a recipient that violates these terms. Such
+termination does not purport to terminate rights separately obtained under
+the upstream MIT License or another independent license.
+
+5. Disclaimer
+
+THE COVERED CONTRIBUTIONS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THEIR AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE COVERED CONTRIBUTIONS OR THE USE
+OR OTHER DEALINGS IN THE COVERED CONTRIBUTIONS.
+
+--------------------------------------------------------------------------
+Original upstream material: MIT License (preserved unchanged)
+Upstream project: https://github.com/ericc-ch/copilot-api
+The following grant applies to the upstream material covered by that notice.
+--------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2025 Erick Christian Purwanto
