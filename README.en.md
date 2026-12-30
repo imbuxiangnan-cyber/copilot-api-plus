@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/copilot-api-plus.svg)](https://www.npmjs.com/package/copilot-api-plus)
 [![CI](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml)
-[![License: Source-available](https://img.shields.io/badge/License-Source--available-orange.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 English | [简体中文](README.md)
 
@@ -1015,6 +1015,8 @@ npx copilot-api-plus@latest start --manual
 
 ## 📄 License
 
-Copyrightable additions and modifications whose holders authorize the new terms use the [Copilot API Plus Restricted Source License 1.0](LICENSE). It excludes Anthropic, PBC and entities controlling, controlled by, or under common control with it, including use on their behalf or sublicensing to them. Other independent users may use the project commercially and integrate it with Claude or Claude Code.
+Copyrightable additions and modifications whose holders authorize the new terms use **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**. The text comes from [the-shop/mitnc's frozen 1.0 version](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE), with only the project's copyright notice substituted. MITNC-1.1 / No Capture has different exclusion rules and is not adopted here.
 
-This is a source-available license with an organizational exclusion, not the standard MIT License or an OSI-approved open source license. Original upstream material remains under MIT, and previously released MIT versions retain their existing grants. See [LICENSE](LICENSE) for the complete scope, exclusion, and preserved upstream notice.
+Section 2 directly excludes Anthropic, its affiliates, successors and assigns, personnel acting on its behalf, and related systems operating for its benefit. Section 2(c) preserves independent third parties' choice of tools or services for their own non-Anthropic purposes, without granting Anthropic rights to retain, train on, or otherwise use the Work. Other compliant users may use the project commercially.
+
+MITNC-1.0 is source-available, not the standard MIT License or an OSI-approved open source license. Original upstream material retains the MIT notice in [LICENSE.upstream](LICENSE.upstream); third-party licenses and grants for previously released copies remain in place. See [NOTICE](NOTICE) for scope and provenance.

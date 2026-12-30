@@ -1,0 +1,28 @@
+Copilot API Plus: license scope and provenance
+
+The root LICENSE adopts MIT + NO CLAUDE License (MITNC-1.0), published by
+The Shop at:
+https://github.com/the-shop/mitnc/blob/v1.0/LICENSE
+Upstream tag v1.0 resolves to commit:
+5230ebdd3ca877695d18482a0c079fd1074df595
+
+Only the copyright notice has been substituted for this project's authorized
+contributions. No exclusion, exception, or other license clause has been
+rewritten. MITNC-1.1 / No Capture is not the license adopted here.
+
+MITNC-1.0 applies only to copyrightable additions and modifications that their
+copyright holders have the right to release, and choose to release, under
+those terms. This project does not claim the right to relicense contributions
+owned by others without their authorization.
+
+The original upstream project is:
+https://github.com/ericc-ch/copilot-api
+Its material remains subject to the original MIT grant and copyright notice
+preserved in LICENSE.upstream. Third-party dependencies retain their own
+licenses. The root LICENSE does not override those independent grants.
+
+Previously distributed copies retain the licenses under which they were
+released. This adoption does not revoke or retroactively replace those grants.
+
+LICENSE, LICENSE.upstream, and this NOTICE are distributed together so that
+recipients can distinguish the applicable terms and preserve upstream notices.

@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/copilot-api-plus.svg)](https://www.npmjs.com/package/copilot-api-plus)
 [![CI](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imbuxiangnan-cyber/copilot-api-plus/actions/workflows/ci.yml)
-[![License: Source-available](https://img.shields.io/badge/License-Source--available-orange.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.en.md) | 简体中文
 
@@ -1014,6 +1014,8 @@ npx copilot-api-plus@latest start --manual
 
 ## 📄 许可证
 
-本项目有权采用新许可的新增及修改内容使用 [Copilot API Plus Restricted Source License 1.0](LICENSE)，仅禁止 Anthropic, PBC 及其控制、受其控制或与其受共同控制的关联实体使用，也不得代表这些主体使用或向其转授权。其他独立用户仍可商用，也可使用 Claude 或 Claude Code 集成。
+本项目有权按新条款发布的新增及修改贡献采用 **[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)**。使用 [the-shop/mitnc 的冻结 1.0 原文](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)，仅替换项目版权署名；不使用排除规则不同的 MITNC-1.1 / No Capture。
 
-这是带主体限制的源码可用许可，不是标准 MIT 或 OSI 认可的开源许可。原上游代码继续使用 MIT；此前已按 MIT 发布的版本保留既有授权。完整适用范围、排除条款及原作者声明见 [LICENSE](LICENSE)。
+该协议第 2 条直接排除 Anthropic、其关联实体、继受者与受让人、代表其行事的人员，以及为其利益运行的相关系统。第 2(c) 条保留独立第三方为自身非 Anthropic 目的选择工具或服务的权利，但不向 Anthropic 授予保留、训练或其他使用本作品的权利。其他符合许可条件的用户仍可商用。
+
+MITNC-1.0 属于源码可用许可，不是标准 MIT 或 OSI 认可的开源许可。原上游代码的 MIT 全文保存在 [LICENSE.upstream](LICENSE.upstream)，第三方及此前版本的既有授权保留；适用范围和来源见 [NOTICE](NOTICE)。

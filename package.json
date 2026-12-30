@@ -22,7 +22,8 @@
     "copilot-api-plus": "./dist/main.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE"
   ],
   "scripts": {
     "build": "tsdown",
