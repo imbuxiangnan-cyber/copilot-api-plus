@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+暂无未发布变更。
+
+## [1.8.2] - 2026-12-30
+
 ### 许可 / Licensing
 
 - 对有权采用新许可的新增及修改贡献采用现成的 MIT + NO CLAUDE（MITNC-1.0）冻结原文，仅替换项目版权署名；同步中英文 README 的版本、来源与排除范围。
@@ -52,7 +56,8 @@
 
 既有已发布版本；详情见 [发布说明](https://github.com/imbuxiangnan-cyber/copilot-api-plus/releases/tag/v1.7.27)。
 
-[Unreleased]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/compare/v1.8.1...main
+[Unreleased]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/compare/v1.8.2...main
+[1.8.2]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/compare/v1.8.1...v1.8.2
 [1.8.1]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/compare/v1.8.0...v1.8.1
 [1.8.0]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/compare/v1.7.27...v1.8.0
 [1.7.27]: https://github.com/imbuxiangnan-cyber/copilot-api-plus/releases/tag/v1.7.27
